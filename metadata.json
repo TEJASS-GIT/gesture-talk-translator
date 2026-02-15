@@ -1,0 +1,9 @@
+
+{
+  "name": "Gesture Talk ASL Translator",
+  "description": "An advanced American Sign Language (ASL) translator that uses Gemini AI to convert English/Devnagri text and voice into ASL grammar and generates visual sign representations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
